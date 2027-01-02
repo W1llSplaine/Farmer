@@ -13,8 +13,8 @@ public class PlayerMovement : MonoBehaviour
     private Vector2 moveInput;
     private bool isSide;
 
-    private static readonly int SpeedHash = Animator.StringToHash("Speed");
-    private static readonly int IsSideHash = Animator.StringToHash("IsSide");
+    private static readonly int SpeedHash = Animator.StringToHash("speed");
+    private static readonly int IsSideHash = Animator.StringToHash("isSide");
 
     void Start()
     {
